@@ -14,7 +14,7 @@ D. Other (please describe)
 
 **Reason:** The API succeeded; an empty text is different from a failed call.
 
-[Answer]: AA
+[Answer]: A
 
 ---
 
