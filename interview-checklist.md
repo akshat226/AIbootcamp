@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
+1.The architecture separates responsibilities: the chat page handles user interaction, the server manages requests, handle() coordinates the workflow, and the agent uses tools to perform specific tasks. This separation makes the system easier to maintain, debug, and extend without mixing UI, business logic, and AI operations. I would avoid adding unnecessary microservices, databases, or extra abstraction layers because they increase complexity without providing clear benefits at this stage.
+2.The AI's answer is validated against the retrieved search results: it must quote a rule ID that actually exists in the search results. The code removes any made-up or invalid rule IDs, and our evals test whether the AI produces accurate, relevant, and properly grounded answers.
+3.The agent cannot independently approve or decide employee claims. The claims tool does not accept an employee ID, refusals happen before any AI call, there is a four-call limit, and the final claim decision requires the manager's approval.
+4.The system retries the Gemini API up to three times with increasing wait intervals using exponential backoff. If all attempts fail, it returns an apology instead of crashing, and the Wi-Fi check helps identify connectivity issues.
+5.Only made-up or synthetic data is sent to the AI model, avoiding exposure of real employee information. API keys are stored in the .env file, and the employee identity is never taken directly from the user's message
+6.The system uses data structures and algorithms suited to each module's requirements. They help organize information, retrieve relevant rules, validate responses, and control the workflow efficiently.
+7.We measure response time and token usage for each answer, while LangSmith tracks the associated API cost. Module 3b requires two or three AI calls because its workflow involves multiple processing stages, increasing both latency and cost.
+8.I developed the system module by module, implementing the chat interface, backend, agent, tools, and validation mechanisms. I used Kiro to assist with planning, code generation, and testing, while Git tags and guide-history document development progress and decisions.
