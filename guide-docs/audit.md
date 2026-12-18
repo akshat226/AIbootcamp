@@ -157,6 +157,13 @@ Follow the classroom G.U.I.D.E. workflow in `.kiro/steering/`. Before you write 
 
 **Decision:** Proceeding to write Finish entry and prepare for commit.
 
+## Commit, 2026-12-18T16:43:57Z
+**Student said:** "Please commit with the message "Module 2: answers from the handbook"
+
+**Done:** Committed 9 files (720 insertions, 3 deletions). Commit hash: b287ef7.
+
+**Decision:** Module 2 complete.
+
 ---
 
 ## FINISH - Module 2 Complete
